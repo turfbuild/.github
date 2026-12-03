@@ -44,7 +44,7 @@ inputs:
     description: "go.mod path for setup-go (language=go)."
     default: "go.mod"
   govulncheck-version:
-    default: "v1.1.4"
+    default: "v1.8.0"
   osvscanner-version:
     default: "v2.2.4"
   golangci-version:
