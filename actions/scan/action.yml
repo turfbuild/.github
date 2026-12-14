@@ -48,7 +48,7 @@ inputs:
   osvscanner-version:
     default: "v2.2.4"
   golangci-version:
-    default: "v2.12.2"
+    default: "v2.15.0"
 
 runs:
   using: composite
